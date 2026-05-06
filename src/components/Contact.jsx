@@ -5,32 +5,30 @@ import { FiMail, FiMapPin, FiPhone, FiSend, FiGithub, FiLinkedin, FiTwitter } fr
 
 const contactInfo = [
   {
-    icon: <FiMail />,
-    label: 'Email',
-    value: 'sajjad@example.com',
-    href: 'mailto:sajjad@example.com',
+    icon: <FiLinkedin />,
+    label: 'LinkedIn',
+    value: 'linkedin.com/in/sajjad-ahmed-0b921718a',
+    href: 'https://www.linkedin.com/in/sajjad-ahmed-0b921718a/',
     color: '#667eea',
   },
   {
     icon: <FiMapPin />,
     label: 'Location',
-    value: 'Hyderabad, India',
+    value: 'Dhaka, Bangladesh',
     href: null,
     color: '#764ba2',
   },
   {
-    icon: <FiPhone />,
-    label: 'Phone',
-    value: '+91 XXXXXXXXXX',
-    href: 'tel:+910000000000',
+    icon: <FiMail />,
+    label: 'Company',
+    value: 'Inovi Solutions',
+    href: null,
     color: '#00d2ff',
   },
 ];
 
 const socials = [
-  { icon: <FiGithub />, href: 'https://github.com/sajjadahmed', label: 'GitHub' },
   { icon: <FiLinkedin />, href: 'https://www.linkedin.com/in/sajjad-ahmed-0b921718a/', label: 'LinkedIn' },
-  { icon: <FiTwitter />, href: 'https://twitter.com/sajjadahmed', label: 'Twitter' },
 ];
 
 const Contact = () => {

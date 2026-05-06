@@ -7,14 +7,12 @@ const footerLinks = [
   { name: 'Skills', href: '#skills' },
   { name: 'Experience', href: '#experience' },
   { name: 'Projects', href: '#projects' },
+  { name: 'Certifications', href: '#certifications' },
   { name: 'Contact', href: '#contact' },
 ];
 
 const socialLinks = [
-  { icon: <FiGithub />, href: 'https://github.com/sajjadahmed' },
   { icon: <FiLinkedin />, href: 'https://www.linkedin.com/in/sajjad-ahmed-0b921718a/' },
-  { icon: <FiTwitter />, href: 'https://twitter.com/sajjadahmed' },
-  { icon: <FiMail />, href: 'mailto:sajjad@example.com' },
 ];
 
 const Footer = () => {
@@ -61,7 +59,8 @@ const Footer = () => {
               lineHeight: 1.7,
               maxWidth: '280px',
             }}>
-              Building beautiful, performant web applications with passion and precision.
+              Certified Salesforce Integration Architect building enterprise-grade solutions
+              with passion and precision.
             </p>
           </div>
 

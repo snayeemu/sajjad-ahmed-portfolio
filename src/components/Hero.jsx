@@ -96,13 +96,13 @@ const Hero = () => {
           <span style={{ color: 'var(--text-muted)' }}>I'm a </span>
           <TypeAnimation
             sequence={[
-              'Software Engineer',
+              'Integration Architect',
               2000,
-              'Full Stack Developer',
+              'Salesforce Developer',
               2000,
-              'UI/UX Enthusiast',
+              'MuleSoft Developer',
               2000,
-              'Problem Solver',
+              'Enterprise Architect',
               2000,
             ]}
             wrapper="span"
@@ -129,8 +129,9 @@ const Hero = () => {
             lineHeight: 1.8,
           }}
         >
-          Building elegant, high-performance web applications with modern technologies.
-          Passionate about clean code, great user experiences, and solving complex problems.
+          Certified Salesforce Integration Architect & MuleSoft Developer with 10+ years of experience
+          building scalable enterprise solutions. Passionate about Salesforce ecosystems, integrations,
+          and AI-driven business automation.
         </motion.p>
 
         <motion.div
@@ -202,9 +203,7 @@ const Hero = () => {
           }}
         >
           {[
-            { icon: <FiGithub />, href: 'https://github.com/sajjadahmed' },
             { icon: <FiLinkedin />, href: 'https://www.linkedin.com/in/sajjad-ahmed-0b921718a/' },
-            { icon: <FiMail />, href: 'mailto:sajjad@example.com' },
           ].map((social, i) => (
             <motion.a
               key={i}

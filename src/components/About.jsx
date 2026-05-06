@@ -3,10 +3,10 @@ import { useInView } from 'react-intersection-observer';
 import { FiCode, FiServer, FiLayout, FiZap } from 'react-icons/fi';
 
 const highlights = [
-  { icon: <FiCode />, label: 'Clean Code', desc: 'Writing maintainable, scalable code' },
-  { icon: <FiServer />, label: 'Backend', desc: 'Robust server-side architecture' },
-  { icon: <FiLayout />, label: 'UI/UX', desc: 'Beautiful, intuitive interfaces' },
-  { icon: <FiZap />, label: 'Performance', desc: 'Optimized & lightning fast' },
+  { icon: <FiCode />, label: 'Salesforce', desc: 'Apex, LWC, Aura, Visualforce' },
+  { icon: <FiServer />, label: 'Integration', desc: 'MuleSoft, REST APIs, SOAP' },
+  { icon: <FiLayout />, label: 'Architecture', desc: 'Enterprise solution design' },
+  { icon: <FiZap />, label: 'AI & Agents', desc: 'Agentforce & AI automation' },
 ];
 
 const About = () => {
@@ -113,7 +113,7 @@ const About = () => {
                   backdropFilter: 'blur(10px)',
                 }}
               >
-                🚀 5+ Years
+                🚀 10+ Years
               </motion.div>
               <motion.div
                 animate={{ y: [0, 10, 0] }}
@@ -149,8 +149,8 @@ const About = () => {
               marginBottom: '20px',
               lineHeight: 1.3,
             }}>
-              A passionate developer crafting{' '}
-              <span className="gradient-text-2">digital experiences</span>
+              A self-motivated{' '}
+              <span className="gradient-text-2">Integration Architect</span>
             </h3>
             <p style={{
               color: 'var(--text-secondary)',
@@ -158,10 +158,10 @@ const About = () => {
               lineHeight: 1.8,
               marginBottom: '16px',
             }}>
-              I'm Sajjad Ahmed, a software engineer with a deep passion for building web applications
-              that are not only functional but also beautiful and performant. With expertise spanning
-              both frontend and backend technologies, I bring ideas to life through clean architecture
-              and thoughtful design.
+              I'm Sajjad Ahmed, a Certified Salesforce Integration Architect and Senior MuleSoft Developer
+              based in Dhaka, Bangladesh. With over 10 years of experience in the software industry,
+              I specialize in Salesforce development, enterprise integrations, and AI-driven automation
+              with Agentforce.
             </p>
             <p style={{
               color: 'var(--text-secondary)',
@@ -169,9 +169,10 @@ const About = () => {
               lineHeight: 1.8,
               marginBottom: '32px',
             }}>
-              I thrive in collaborative environments and love tackling challenging problems. Whether it's
-              designing scalable APIs, creating responsive UIs, or optimizing database performance, I
-              approach every project with enthusiasm and attention to detail.
+              I have successfully developed, deployed, and worked in 20+ different Salesforce orgs
+              covering Apex, LWC, Aura, Visualforce, MuleSoft integrations, and more. My journey
+              began in PHP and transitioned to Salesforce in 2018. I'm passionate about solving
+              complex enterprise challenges and building scalable solutions.
             </p>
 
             {/* Quick stats */}
@@ -182,9 +183,9 @@ const About = () => {
               marginBottom: '32px',
             }}>
               {[
-                { number: '5+', label: 'Years Experience' },
-                { number: '20+', label: 'Projects Done' },
-                { number: '10+', label: 'Happy Clients' },
+                { number: '10+', label: 'Years Experience' },
+                { number: '20+', label: 'Orgs Delivered' },
+                { number: '5', label: 'Certifications' },
               ].map((stat, i) => (
                 <div key={i} style={{ textAlign: 'center' }}>
                   <div style={{
