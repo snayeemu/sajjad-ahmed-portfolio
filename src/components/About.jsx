@@ -85,15 +85,16 @@ const About = () => {
                 overflow: 'hidden',
                 animation: 'morph 8s ease-in-out infinite',
               }}>
-                <span style={{
-                  fontSize: '6rem',
-                  fontWeight: 800,
-                  background: 'var(--accent-gradient)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                }}>
-                  SA
-                </span>
+                <img
+                  src={import.meta.env.BASE_URL + 'profile_pic.png'}
+                  alt="Sajjad Ahmed"
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    borderRadius: 'inherit',
+                  }}
+                />
               </div>
               {/* Floating badges */}
               <motion.div
